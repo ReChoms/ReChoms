@@ -1,7 +1,7 @@
 <h1 align="center">👋 Hey there, I'm <span style="color:#00BFFF">René </span></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Systems+%26+ML+Infrastructure+Engineer;Mechanical+Sympathy+%C2%B7+Zero-Copy+Rust;Bare-Metal+Linux+%C2%B7+Distributed+Systems;Quantitative+Math+%28M.Sc.%29+%C2%B7+CUDA+Compute&font=Fira+Code&center=true&width=560&height=50&duration=2500&pause=1200&color=00C6FF&vCenter=true&size=20" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Systems+%26+ML+Infrastructure+Engineer;Mechanical+Sympathy+%C2%B7+Zero-Copy+Rust;Bare-Metal+Linux+%C2%B7+Distributed+Systems;Quantitative+Economics+%28M.Sc.%29&font=Fira+Code&center=true&width=560&height=50&duration=2500&pause=1200&color=00C6FF&vCenter=true&size=20" alt="Typing SVG" />
 </p>
 
 <p align="center">

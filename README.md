@@ -17,28 +17,17 @@
 ---
 
 ## 💫 About Me 
-- 🧑‍💻 **Systems & ML Infrastructure Engineer** based in Germany.
-- ⚙️ **Mechanical Sympathy & Performance**: I build data engines and compute runtimes down to the byte—prioritizing cache-line alignment, zero-copy memory layouts (Apache Arrow), Linux kernel socket tuning, and deterministic resource lifecycles without runtime bloat.
-- 📐 **Quantitative Foundation**: Master's in Economics (heavy econometrics, matrix linear algebra, and DSGE stochastic modeling) combined with 4 years of enterprise software experience (SAP/ABAP, pitched and spearheaded an enterprise AI department).
-- 🐧 **Linux-Native & Daemonless**: Focused on bare-metal systems, Linux socket physics, and daemonless, rootless containerization via **Podman** over opaque cloud orchestrator overlays.
-- 🔭 **Future Focus (Post-Query Engine)**: Once `rust-enterprise-query-engine` concludes, the next engineering milestones focus on low-latency distributed systems, WebAssembly edge runtimes (`WASI 0.2`), and low-level GPU acceleration (**CUDA**).
-
-```text
-┌────────────────────────────────────────────────────────────────────────┐
-│  SYSTEMS PHILOSOPHY: Mechanical Sympathy & Zero-Copy Data Runtimes     │
-├────────────────────────────────────────────────────────────────────────┤
-│  • Memory:    Contiguous Stride Buffers · Apache Arrow Columnar RAM    │
-│  • Network:   Dual-Door Hexagonal (Axum REST :8080 + Tonic gRPC :50051)│
-│  • Kernel:    socket2 TCP_NODELAY · 128KB Buffers · Epoll Concurrency  │
-│  • Runtime:   Bare-Metal Linux Native · Rootless OCI (Podman)          │
-└────────────────────────────────────────────────────────────────────────┘
-```
+- 🧑‍💻 **Software & ML Systems Engineer** based in Germany.
+- ⚙️ **Compiled Data Engines**: Building dual-protocol query engines in **Rust** (Axum REST + Tonic gRPC), bridging enterprise data schemas with local AI models.
+- 📐 **Quantitative Foundation**: Master's in Economics (heavy econometrics, quantitative data science, matrix linear algebra) combined with 4 years of enterprise software experience (SAP/ABAP, pitched and spearheaded an enterprise AI department).
+- 🐧 **Linux & Containers**: Developing on Linux and using daemonless, rootless containerization via **Podman**.
+- 🔭 **Future Focus (Post-Query Engine)**: Once `rust-enterprise-query-engine` concludes, upcoming learning milestones focus on distributed systems, WebAssembly edge runtimes (`WASI 0.2`), and GPU compute (**CUDA**).
 
 ## 🧠 Languages & Tools
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,linux,cpp,wasm,py,neovim,git&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=rust,linux,wasm,py,neovim,git&theme=dark" />
   </a>
   <br/>
   <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/podman.svg" width="36" title="Podman" style="vertical-align: middle; margin: 8px 6px;"/>
@@ -70,7 +59,7 @@
 3. 🚀 **[CUDA / Low-Latency Inference Engine]** — High-Throughput Tensor Compute Runtimes *(Upcoming)*
    <br/>
    <img src="https://img.shields.io/badge/Compute-NVIDIA_CUDA-76B900?style=flat-square&logo=nvidia" />
-   <img src="https://img.shields.io/badge/Language-Rust_%2B_C%2B%2B-dea584?style=flat-square" />
+   <img src="https://img.shields.io/badge/Language-Rust-dea584?style=flat-square&logo=rust" />
    <br/>
    * *Architecture*: High-throughput parallelized ML kernel execution, memory-coalesced tensor compute, and sub-millisecond batch dispatch.<br/>![Progress](https://geps.dev/progress/0)
 

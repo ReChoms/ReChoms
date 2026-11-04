@@ -17,11 +17,7 @@
 ---
 
 ## 💫 About Me 
-- 🧑‍💻 **Software & ML Systems Engineer** based in Germany.
-- ⚙️ **Compiled Data Engines**: Building dual-protocol query engines in **Rust** (Axum REST + Tonic gRPC), bridging enterprise data schemas with local AI models.
-- 📐 **Quantitative Foundation**: Master's in Economics (heavy econometrics, quantitative data science, matrix linear algebra) combined with 4 years of enterprise software experience (SAP/ABAP, pitched and spearheaded an enterprise AI department).
-- 🐧 **Linux & Containers**: Developing on Linux and using daemonless, rootless containerization via **Podman**.
-- 🔭 **Future Focus (Post-Query Engine)**: Once `rust-enterprise-query-engine` concludes, upcoming learning milestones focus on distributed systems, WebAssembly edge runtimes (`WASI 0.2`), and GPU compute (**CUDA**).
+I use this space to build and share my projects, and as a personal memory aid for the technical books and papers I read. The goal is simple: to be able to look back one day and see a comprehensive record of everything I've built, learned, and explored.
 
 ## 🧠 Languages & Tools
 

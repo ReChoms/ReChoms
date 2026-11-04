@@ -19,6 +19,10 @@
 ## 💫 About Me 
 Well, I'm here and I use this GitHub page to share projects and keep a memory help for stuff I read. Would love to look back one day and just see a big list of all the things I have done.
 
+<p align="center">
+  <img src="assets/penguin_rust_cpp.gif" alt="Systems Linux Penguin with Rust, C++ and Math" width="560" />
+</p>
+
 ## 🧠 Languages & Tools
 
 <p align="center">

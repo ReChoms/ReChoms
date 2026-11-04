@@ -1,0 +1,8 @@
+# Local avatar and artwork assets (do not upload)
+assets/*
+!assets/penguin_rust_cpp.gif
+torus_knot_avatar.jpg
+torus_knot_vector.png
+*.jpg
+*.jpeg
+*.png

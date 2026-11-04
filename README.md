@@ -59,7 +59,7 @@
 3. 🚀 **[CUDA / Low-Latency Inference Engine]** — High-Throughput Tensor Compute Runtimes *(Upcoming)*
    <br/>
    <img src="https://img.shields.io/badge/Compute-NVIDIA_CUDA-76B900?style=flat-square&logo=nvidia" />
-   <img src="https://img.shields.io/badge/Language-Rust-dea584?style=flat-square&logo=rust" />
+   <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B" />
    <br/>
    * *Architecture*: High-throughput parallelized ML kernel execution, memory-coalesced tensor compute, and sub-millisecond batch dispatch.<br/>![Progress](https://geps.dev/progress/0)
 
@@ -82,11 +82,9 @@ A public archive of books I have read to deepen my understanding of ML and Syste
 
 **⚙️ Systems & Software Engineering**
 * *Designing Data-Intensive Applications* (Kleppmann) — ![Progress](https://geps.dev/progress/100), new edition outstanding
-* *Pragmatic Programmer* (Hunt/Thomas) — ![Progress](https://geps.dev/progress/10)
-* *Clean Code* (Martin) — ![Progress](https://geps.dev/progress/30)
+* *Clean Code* (Martin) — ![Progress](https://geps.dev/progress/100)
 
 **📈 Statistics, Economics & Finance**
-* *Elements of Statistical Learning* (Hastie et al.) — ![Progress](https://geps.dev/progress/0)
 * *Household Dynamics* (Lord) — ![Progress](https://geps.dev/progress/100)
 * *Forecasting for Economics and Business* (González-Rivera) — ![Progress](https://geps.dev/progress/100)
 * *Introductory Econometrics for Finance* (Brooks) — ![Progress](https://geps.dev/progress/100)

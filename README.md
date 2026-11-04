@@ -17,7 +17,7 @@
 ---
 
 ## 💫 About Me 
-I use this space to build and share my projects, and as a personal memory aid for the technical books and papers I read. The goal is simple: to be able to look back one day and see a comprehensive record of everything I've built, learned, and explored.
+Well, I'm here and I use this GitHub page to share projects and keep a memory help for stuff I read. Would love to look back one day and just see a big list of all the things I have done.
 
 ## 🧠 Languages & Tools
 

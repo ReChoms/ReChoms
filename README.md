@@ -97,7 +97,7 @@ Topics and papers I have researched and posted about:
 ### Posts
 
 ### Papers
-* 📄 *Attention Is All You Need* (Vaswani et al., NeurIPS 2017) — ![Progress](https://geps.dev/progress/60)
+* 📄 *Attention Is All You Need* (Vaswani et al., NeurIPS 2017) — ![Progress](https://geps.dev/progress/100)
 * 📈 *Scaling Laws for Neural Language Models* (Kaplan et al., 2020) — ![Progress](https://geps.dev/progress/100)
 * 🚀 *The Power of 10 — NASA's Rules for Safety-Critical Code* (Holzmann, 2006) — ![Progress](https://geps.dev/progress/100)
 * 💻 *JSF C++ Coding Standards* (Lockheed Martin, 2005) — ![Progress](https://geps.dev/progress/100)

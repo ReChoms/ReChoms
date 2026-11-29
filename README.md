@@ -48,7 +48,23 @@ Well, I'm here and I use this GitHub page to share projects and keep a memory he
    <br/>
    * *Architecture*: Zero-copy Apache Arrow memory streaming, pure-Rust Protobuf compilation via `protox`, Linux kernel socket tuning (`TCP_NODELAY`, 128KB buffers), Layer 7 Tower load-shedding, and AST SQL security firewalls.<br/>![Progress](https://geps.dev/progress/85)
 
-2. ⚡ **[statefabric_engine]** — Edge-Native Distributed MapReduce & Storage Engine *(Upcoming)*
+2. 🌊 **[floodgate](https://github.com/ReChoms/floodgate)** — Zero-GC, Dual-Protocol Load Generator & Latency Profiler *(Active)*
+   <br/>
+   <img src="https://img.shields.io/badge/Rust-100%25_Pure-dea584?style=flat-square&logo=rust" />
+   <img src="https://img.shields.io/badge/Protocols-HTTP%2F1.1_%2B_gRPC-00BFFF?style=flat-square" />
+   <img src="https://img.shields.io/badge/Scheduling-Open--Loop_Pacer-7AA2F7?style=flat-square" />
+   <br/>
+   * *Architecture*: Global open-loop arrival pacer (`tokio::time::sleep_until`) eliminating coordinated omission, zero-decode `RawBytesCodec` gRPC worker pools (`tonic`), `protox` schema compilation, and composite CI SLO guardrails.<br/>![Progress](https://geps.dev/progress/70)
+
+3. 📖 **[markdown_reader](https://github.com/ReChoms/markdown_reader)** (`mdreader`) — Lightweight C++20 Markdown & Technical Reader *(Active)*
+   <br/>
+   <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat-square&logo=c%2B%2B" />
+   <img src="https://img.shields.io/badge/Rendering-WebKitGTK_6-4A86CF?style=flat-square" />
+   <img src="https://img.shields.io/badge/Math_%26_Diagrams-KaTeX_%2B_Mermaid-9ECE6A?style=flat-square" />
+   <br/>
+   * *Architecture*: Single-binary Unix viewer reading files or `stdin`, live disk-reload preserving scroll/zoom, Vim keybindings (`j`/`k`/`d`/`u`/`gg`/`G`), KaTeX + Mermaid rendering, and planned native EPUB support.<br/>![Progress](https://geps.dev/progress/80)
+
+4. ⚡ **[statefabric_engine]** — Edge-Native Distributed MapReduce & Storage Engine *(Upcoming)*
    <br/>
    <img src="https://img.shields.io/badge/Runtime-WASI_0.2_%2F_Wasm-654FF0?style=flat-square&logo=webassembly" />
    <img src="https://img.shields.io/badge/Engine-MapReduce-yellow?style=flat-square" />
@@ -56,7 +72,7 @@ Well, I'm here and I use this GitHub page to share projects and keep a memory he
    <br/>
    * *Architecture*: Distributed state machines, pull-based task scheduling, fault-tolerant at-least-once task execution, and automated chaos testing.<br/>![Progress](https://geps.dev/progress/0)
 
-3. 🚀 **[CUDA / Low-Latency Inference Engine]** — High-Throughput Tensor Compute Runtimes *(Upcoming)*
+5. 🚀 **[CUDA / Low-Latency Inference Engine]** — High-Throughput Tensor Compute Runtimes *(Upcoming)*
    <br/>
    <img src="https://img.shields.io/badge/Compute-NVIDIA_CUDA-76B900?style=flat-square&logo=nvidia" />
    <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B" />

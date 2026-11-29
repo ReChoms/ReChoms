@@ -1,7 +1,7 @@
-<h1 align="center">👋 Hey there, I'm <span style="color:#00BFFF">René </span></h1>
+<h1 align="center">👋 Hey there, I'm René</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Systems+%26+ML+Infrastructure+Engineer;Mechanical+Sympathy+%C2%B7+Zero-Copy+Rust;Bare-Metal+Linux+%C2%B7+Distributed+Systems;Quantitative+Economics+%28M.Sc.%29&font=Fira+Code&center=true&width=560&height=50&duration=2500&pause=1200&color=00C6FF&vCenter=true&size=20" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?lines=Quantitative+Economics+%28M.Sc.%29+%C2%B7+Systems+Builder;Rust+%26+C%2FC%2B%2B+%C2%B7+Computer+Architecture+%28CS%3AAPP%29;Analytical+Data+Engines+%C2%B7+Linux+%C2%B7+AI+Systems;Learning+in+Public+%26+Writing+Technical+Notes&font=Fira+Code&center=true&width=600&height=50&duration=2500&pause=1200&color=7AA2F7&vCenter=true&size=20" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ Well, I'm here and I use this GitHub page to share projects and keep a memory he
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,linux,wasm,py,neovim,git&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=rust,c,cpp,linux,wasm,py,neovim,git&theme=dark" />
   </a>
   <br/>
   <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/podman.svg" width="36" title="Podman" style="vertical-align: middle; margin: 8px 6px;"/>
@@ -74,13 +74,14 @@ Well, I'm here and I use this GitHub page to share projects and keep a memory he
 A public archive of books I have read to deepen my understanding of ML and Systems:
 
 **🤖 Machine Learning & AI**
-* *Deep Learning* (Goodfellow) — ![Progress](https://geps.dev/progress/1)
 * *AI Engineering* (Huyen) — ![Progress](https://geps.dev/progress/100)
 * *Agentic Design Patterns* (Gulli) — ![Progress](https://geps.dev/progress/100)
 * *The AI Conundrum* (Briggs) — ![Progress](https://geps.dev/progress/100)
 * *AI: A Systems Approach* (Martinez/Kifle) — ![Progress](https://geps.dev/progress/100)
 
 **⚙️ Systems & Software Engineering**
+* *Computer Systems: A Programmer's Perspective* (Bryant & O'Hallaron) — ![Progress](https://geps.dev/progress/15)
+* *Modern Software Engineering* (Farley) — ![Progress](https://geps.dev/progress/80)
 * *Designing Data-Intensive Applications* (Kleppmann) — ![Progress](https://geps.dev/progress/100), new edition outstanding
 * *Clean Code* (Martin) — ![Progress](https://geps.dev/progress/100)
 
@@ -95,6 +96,8 @@ A public archive of books I have read to deepen my understanding of ML and Syste
 ## 📝 Posts & Paper Notes
 Topics and papers I have researched and posted about:
 ### Posts
+* ✍️ [NASA's Power of 10 vs. Lockheed's JSF: Safety-Critical Coding](https://www.linkedin.com/pulse/nasas-power-10-vs-lockheeds-jsf-how-safety-critical-coding-choms%C3%A9-avzte/)
+* ✍️ [The Verifier Gap: Why LeetCode Still Makes Sense](https://www.linkedin.com/pulse/verifier-gap-why-leetcode-still-makes-sense-google-big-ren%C3%A9-choms%C3%A9-gzkqe/)
 
 ### Papers
 * 📄 *Attention Is All You Need* (Vaswani et al., NeurIPS 2017) — ![Progress](https://geps.dev/progress/100)

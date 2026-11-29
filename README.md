@@ -27,7 +27,7 @@ Well, I'm here and I use this GitHub page to share projects and keep a memory he
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=rust,c,cpp,linux,wasm,py,neovim,git&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=rust,c,cpp,js,linux,wasm,py,neovim,git&theme=dark" />
   </a>
   <br/>
   <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/podman.svg" width="36" title="Podman" style="vertical-align: middle; margin: 8px 6px;"/>

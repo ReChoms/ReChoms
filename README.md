@@ -90,6 +90,7 @@ Well, I'm here and I use this GitHub page to share projects and keep a memory he
 A public archive of books I have read to deepen my understanding of ML and Systems:
 
 **🤖 Machine Learning & AI**
+* *An Illustrated Guide to AI Agents* (Grootendorst & Alammar) — ![Progress](https://geps.dev/progress/10)
 * *AI Engineering* (Huyen) — ![Progress](https://geps.dev/progress/100)
 * *Agentic Design Patterns* (Gulli) — ![Progress](https://geps.dev/progress/100)
 * *The AI Conundrum* (Briggs) — ![Progress](https://geps.dev/progress/100)

@@ -81,7 +81,7 @@ Well, I'm here and I use this GitHub page to share projects and keep a memory he
 
 <p align="center">
   <img src="assets/systems_hud.svg" width="48%" alt="Latency and Learning Radar" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ReChoms&layout=compact&theme=tokyonight&hide_border=true&title_color=00C6FF" width="48%" />
+  <img src="assets/lang_hud.svg" width="48%" alt="Language Telemetry Cockpit Display" />
 </p>
 
 ---

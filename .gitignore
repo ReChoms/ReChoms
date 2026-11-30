@@ -2,6 +2,7 @@
 assets/*
 !assets/penguin_rust_cpp.gif
 !assets/systems_hud.svg
+!assets/lang_hud.svg
 torus_knot_avatar.jpg
 torus_knot_vector.png
 *.jpg

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="195" viewBox="0 0 450 195" role="img" aria-label="Systems Latency and Learning Radar">
+  <defs>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b27" />
+      <stop offset="100%" stop-color="#16161e" />
+    </linearGradient>
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00c6ff" stop-opacity="0.30" />
+      <stop offset="100%" stop-color="#00c6ff" stop-opacity="0.00" />
+    </linearGradient>
+    <linearGradient id="waveStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" />
+      <stop offset="50%" stop-color="#00c6ff" />
+      <stop offset="100%" stop-color="#9ece6a" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="scopeClip">
+      <rect x="20" y="42" width="410" height="66" rx="6" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .bg { fill: url(#cardGrad); stroke: #292e42; stroke-width: 1.5; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .heading { fill: #00c6ff; font-size: 15.5px; font-weight: 700; }
+    .pill-bg { fill: #24283b; stroke: #3b4261; stroke-width: 1; }
+    .pill-txt { fill: #9ece6a; font-size: 9.5px; font-weight: 700; }
+    .grid { stroke: #24283b; stroke-width: 1; }
+    .slo { stroke: #e0af68; stroke-width: 1; stroke-dasharray: 3 3; opacity: 0.45; }
+    .slo-txt { fill: #e0af68; font-size: 8.5px; opacity: 0.85; }
+    .scope-lbl { fill: #7aa2f7; font-size: 9.5px; font-weight: 700; }
+    .k-stack { fill: #7aa2f7; font-size: 10.5px; font-weight: 700; }
+    .k-build { fill: #e0af68; font-size: 10.5px; font-weight: 700; }
+    .k-read  { fill: #9ece6a; font-size: 10.5px; font-weight: 700; }
+    .v { fill: #c0caf5; font-size: 10.5px; }
+
+    @keyframes sweep {
+      0% { stroke-dashoffset: 520; }
+      72%, 100% { stroke-dashoffset: 0; }
+    }
+    @keyframes areaFade {
+      0%, 15% { opacity: 0.25; }
+      70%, 100% { opacity: 0.95; }
+    }
+    @keyframes ping {
+      0% { r: 3.5; opacity: 1; }
+      100% { r: 11; opacity: 0; }
+    }
+
+    .wave {
+      fill: none;
+      stroke: url(#waveStroke);
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 520;
+      animation: sweep 3.8s ease-in-out infinite;
+    }
+    .area {
+      fill: url(#waveFill);
+      animation: areaFade 3.8s ease-in-out infinite;
+    }
+    .ping-ring {
+      fill: none;
+      stroke: #9ece6a;
+      stroke-width: 1.5;
+      animation: ping 1.8s ease-out infinite;
+    }
+  </style>
+
+  <rect class="bg" x="1" y="1" width="448" height="193" rx="8" />
+
+  <!-- Header -->
+  <text x="20" y="28" class="sans heading">Latency &amp; Learning Radar</text>
+  <rect class="pill-bg" x="328" y="14" width="72" height="18" rx="9" />
+  <text x="364" y="26.5" text-anchor="middle" class="mono pill-txt">p99 · 0.8ms</text>
+  <circle cx="420" cy="23" r="3.5" fill="#9ece6a" />
+  <circle class="ping-ring" cx="420" cy="23" r="3.5" />
+
+  <!-- Oscilloscope panel -->
+  <rect x="20" y="42" width="410" height="66" rx="6" fill="#13141c" stroke="#292e42" stroke-width="1" />
+  <g clip-path="url(#scopeClip)">
+    <line class="grid" x1="20" y1="64" x2="430" y2="64" />
+    <line class="grid" x1="20" y1="86" x2="430" y2="86" />
+    <line class="grid" x1="122" y1="42" x2="122" y2="108" />
+    <line class="grid" x1="225" y1="42" x2="225" y2="108" />
+    <line class="grid" x1="328" y1="42" x2="328" y2="108" />
+    <line class="slo" x1="20" y1="58" x2="430" y2="58" />
+
+    <!-- Under-curve gradient -->
+    <path class="area" d="M26,89 L72,89 L88,75 L102,92 L128,87 L166,87 L180,52 L194,93 L212,86 L265,86 L282,70 L296,90 L340,86 L360,61 L374,91 L424,86 L424,108 L26,108 Z" />
+
+    <!-- Animated trace -->
+    <path class="wave" filter="url(#glow)" d="M26,89 L72,89 L88,75 L102,92 L128,87 L166,87 L180,52 L194,93 L212,86 L265,86 L282,70 L296,90 L340,86 L360,61 L374,91 L424,86" />
+
+    <!-- Traveling beacon dot -->
+    <circle r="3" fill="#ffffff" filter="url(#glow)" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.06;0.74;0.82" dur="3.8s" repeatCount="indefinite" />
+      <animateMotion dur="3.8s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.72;1" calcMode="linear" path="M26,89 L72,89 L88,75 L102,92 L128,87 L166,87 L180,52 L194,93 L212,86 L265,86 L282,70 L296,90 L340,86 L360,61 L374,91 L424,86" />
+    </circle>
+  </g>
+  <text x="29" y="54" class="mono scope-lbl">OPEN-LOOP PACER</text>
+  <text x="422" y="54" text-anchor="end" class="mono slo-txt">SLO</text>
+
+  <!-- HUD specs -->
+  <circle cx="23" cy="128.5" r="2.5" fill="#7aa2f7" />
+  <text x="32" y="132" class="mono k-stack">STACK</text>
+  <text x="76" y="132" class="mono v">Rust · C++20 · Linux · Wasm · Podman</text>
+
+  <circle cx="23" cy="148.5" r="2.5" fill="#e0af68" />
+  <text x="32" y="152" class="mono k-build">BUILD</text>
+  <text x="76" y="152" class="mono v">Query Engine 85% · Floodgate 70% · mdreader 80%</text>
+
+  <circle cx="23" cy="168.5" r="2.5" fill="#9ece6a" />
+  <text x="32" y="172" class="mono k-read">READ</text>
+  <text x="76" y="172" class="mono v">AI Agents 10% · CS:APP 15% · Modern SWE 80%</text>
+</svg>

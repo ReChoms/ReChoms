@@ -97,7 +97,7 @@ A public archive of books I have read to deepen my understanding of ML and Syste
 * *AI: A Systems Approach* (Martinez/Kifle) — ![Progress](https://geps.dev/progress/100)
 
 **⚙️ Systems & Software Engineering**
-* *Computer Systems: A Programmer's Perspective* (Bryant & O'Hallaron) — ![Progress](https://geps.dev/progress/15)
+* *Computer Systems: A Programmer's Perspective* (Bryant & O'Hallaron) — ![Progress](https://geps.dev/progress/16)
 * *Modern Software Engineering* (Farley) — ![Progress](https://geps.dev/progress/80)
 * *Designing Data-Intensive Applications* (Kleppmann) — ![Progress](https://geps.dev/progress/100), new edition outstanding
 * *Clean Code* (Martin) — ![Progress](https://geps.dev/progress/100)

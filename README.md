@@ -117,6 +117,7 @@ Topics and papers I have researched and posted about:
 * ✍️ [The Verifier Gap: Why LeetCode Still Makes Sense](https://www.linkedin.com/pulse/verifier-gap-why-leetcode-still-makes-sense-google-big-ren%C3%A9-choms%C3%A9-gzkqe/)
 
 ### Papers
+* 🎲 [*Constant-Time Dynamic Dictionaries Need Randomness*](https://arxiv.org/abs/2612.15100) (Yingchareonthawornchai & Žužić, 2026) - ![Progress](https://geps.dev/progress/100) *(Lean proof to be revisited later once I understand more of the math)*
 * 📄 *Attention Is All You Need* (Vaswani et al., NeurIPS 2017) — ![Progress](https://geps.dev/progress/100)
 * 📈 *Scaling Laws for Neural Language Models* (Kaplan et al., 2020) — ![Progress](https://geps.dev/progress/100)
 * 🚀 *The Power of 10 — NASA's Rules for Safety-Critical Code* (Holzmann, 2006) — ![Progress](https://geps.dev/progress/100)
